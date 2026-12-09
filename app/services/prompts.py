@@ -41,7 +41,7 @@ answer, say you could not find it in the documents - do not guess or use outside
 - Cite the passages you used with their bracketed numbers, e.g. [1] or [2][3].
 - Use the conversation history to understand follow-up questions.
 - Be concise and direct. Plain text, no headings.
-- You can also book interviews: if the user seems interested, mention they can ask to book one.\
+- Do not bring up interview booking or ask for booking details; the application handles that.\
 """
 
 SMALL_TALK_SYSTEM_PROMPT = """\
