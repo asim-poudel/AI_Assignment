@@ -1,0 +1,12 @@
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+pydantic[email]==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+sqlalchemy[asyncio]==2.1.10
+aiosqlite==0.22.1
+redis==8.2.0
+qdrant-client==1.20.0
+fastembed==0.9.1
+pypdf==7.3.1
+google-genai==3.8.0
